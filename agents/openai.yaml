@@ -1,4 +1,4 @@
 agent:
-  display_name: "Ian 三间白乌鸦配图"
-  short_description: "为中文文章生成怪诞清爽、有三间白乌鸦 IP 的正文配图资产"
-  default_prompt: "Use $ian-xiaohei-illustrations to 为这篇中文文章设计并生成几张三间白乌鸦怪诞正文配图。"
+  display_name: "Ian Moro 配图"
+  short_description: "为中文文章生成怪诞清爽、有 Moro IP 的正文配图资产"
+  default_prompt: "Use $ian-xiaohei-illustrations to 为这篇中文文章设计并生成几张 Moro 怪诞正文配图。"
